@@ -2,7 +2,7 @@
 
 这个仓库当前已经从模板收敛成一个本地 `computer-use` 项目。主线仍是 Swift 实现的 macOS automation MCP server，同时新增了实验性的 Windows 和 Linux runtime，用独立 Go 二进制暴露同一组 9 个 Computer Use tools。
 
-正式产品身份为 **Cherry Computer Use**：macOS Bundle ID `com.cherryai.cherrystudio.computer-use`，开发版为 `.dev`。SDK 由 Changesets 管理版本，并随同版本六个平台后端包发布到 Cherry scope，CLI workspace 为 private，暂不公开发布，见 [发布指南](releases/RELEASE_GUIDE.md)。
+正式产品身份为 **Cherry Computer Use**：macOS Bundle ID `com.cherryai.cherrystudio.computer-use`，开发版为 `.dev`。 MEA Cowork fork 的 macOS 权限引导使用 bundle 的显示名，构建默认显示 MEA Cowork Computer Use。Bundle ID 与 SDK 查找的文件名继续兼容现有包。SDK 由 Changesets 管理版本，并随同版本六个平台后端包发布到 Cherry scope，CLI workspace 为 private，暂不公开发布，见 [发布指南](releases/RELEASE_GUIDE.md)。
 
 ## 当前目录结构
 

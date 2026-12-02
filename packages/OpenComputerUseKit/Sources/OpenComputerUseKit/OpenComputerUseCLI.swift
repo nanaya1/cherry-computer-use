@@ -99,7 +99,7 @@ public func openComputerUseHelpText(command: String? = nil) -> String {
     switch command {
     case nil:
         return """
-        Cherry Computer Use
+        \(PermissionSupport.currentBundleDisplayName())
 
         Usage:
           open-computer-use [command] [options]

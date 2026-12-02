@@ -108,12 +108,12 @@ public struct PermissionDiagnostics: Sendable {
 }
 
 public enum PermissionSupport {
-    public static let bundleDisplayName = "Cherry Computer Use"
+    public static let bundleDisplayName = "MEA Cowork Computer Use"
     public static let bundleIdentifier = "com.cherryai.cherrystudio.computer-use"
-    public static let developmentBundleDisplayName = "Cherry Computer Use (Dev)"
+    public static let developmentBundleDisplayName = "MEA Cowork Computer Use (Dev)"
     public static let developmentBundleIdentifier = "com.cherryai.cherrystudio.computer-use.dev"
-    private static let releaseAppBundleName = "\(bundleDisplayName).app"
-    private static let developmentAppBundleName = "\(developmentBundleDisplayName).app"
+    private static let releaseAppBundleName = "Cherry Computer Use.app"
+    private static let developmentAppBundleName = "Cherry Computer Use (Dev).app"
     private static let appVariantInfoKey = "OpenComputerUseAppVariant"
     private static let npmPackageNames = [
         "@cherrystudio/computer-use-cli",

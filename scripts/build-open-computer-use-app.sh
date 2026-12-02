@@ -243,13 +243,13 @@ icon_master_png="${repo_root}/assets/app-icons/cherry-computer-use-1024.png"
 iconset_build_script="${repo_root}/scripts/build-apple-iconset.sh"
 cursor_reference_source="${repo_root}/docs/references/codex-computer-use-reverse-engineering/assets/extracted-2026-04-19/official-software-cursor-window-252.png"
 
-bundle_display_name="Cherry Computer Use"
+bundle_display_name="MEA Cowork Computer Use"
 bundle_identifier="com.cherryai.cherrystudio.computer-use"
 app_variant="release"
 app_bundle_name="${release_app_bundle_name}"
 
 if [[ "${configuration}" != "release" ]]; then
-  bundle_display_name="Cherry Computer Use (Dev)"
+  bundle_display_name="MEA Cowork Computer Use (Dev)"
   bundle_identifier="com.cherryai.cherrystudio.computer-use.dev"
   app_variant="dev"
   app_bundle_name="${development_app_bundle_name}"
